@@ -23,11 +23,35 @@ if (one('.hero')) {
   one('.prev').onclick = () => show(-1);
   one('.forward').onclick = () => show(1);
   const buttons = all('.filters button');
+  const pageUrl = new URL(location.href);
+  function filter(key, save = false) {
+    if (!buttons.some(b => b.dataset.filter === key)) key = 'todos';
+    buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === key));
+    cards.forEach(c => c.hidden = key !== 'todos' && c.dataset.type !== key);
+    const count = cards.filter(c => !c.hidden).length;
+    one('#results').textContent = count + (document.documentElement.lang === 'es' ? ' proyectos' : ' projects');
+    if (save) {
+      pageUrl.hash = '#proyectos';
+      if (key === 'todos') pageUrl.searchParams.delete('categoria');
+      else pageUrl.searchParams.set('categoria', key);
+      history.replaceState(null, '', pageUrl);
+    }
+    const query = key === 'todos' ? '' : '?categoria=' + key;
+    all('.langs a').forEach(l => {
+      l.href = l.getAttribute('href').split(/[?#]/)[0] + query + (query ? '#proyectos' : '');
+    });
+    cards.forEach(c => c.href = c.getAttribute('href').split('?')[0] + query);
+  }
   one('.filters').hidden = false;
-  buttons.forEach((b, i) => b.onclick = () => {
-    buttons.forEach(item => item.setAttribute('aria-pressed', item === b));
-    cards.forEach(c => c.hidden = i !== 0 && +c.dataset.type !== i);
-  });
+  buttons.forEach(b => b.onclick = () => filter(b.dataset.filter, true));
+  filter(pageUrl.searchParams.get('categoria'));
+} else {
+  const cat = new URLSearchParams(location.search).get('categoria');
+  if (['finalizado', 'en-desarrollo', 'colaboraciones'].includes(cat)) {
+    const back = one('.back');
+    if (back) back.href = back.href.replace('#card-', '?categoria=' + cat + '#card-');
+    all('.langs a').forEach(a => a.href += '?categoria=' + cat);
+  }
 }
 
 const viewer = one('dialog');

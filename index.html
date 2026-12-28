@@ -14,7 +14,8 @@
 <meta property="og:image" content="https://joseramonga.github.io/catacumbas.jpg">
 <meta property="og:url" content="https://joseramonga.github.io/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:,">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 64x64">
+<link rel="icon" href="mando.svg" type="image/svg+xml" sizes="any">
 <link rel="preload" href="barlow.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="portfolio.css">
 <script defer src="portfolio.js"></script>
@@ -55,44 +56,45 @@
 <div class="wrap controlwrap"><div class="pager" hidden><span class="counter">01</span><span class="meter"><i></i></span>03 <button class="prev" aria-label="Anterior"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7 7-7-7 7-7"/></svg></button><button class="forward" aria-label="Siguiente"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div>
 </section>
 <section class="wrap work" id="proyectos">
-<div class="row"><h2>Proyectos</h2><div class="filters" hidden><button aria-pressed="true">Todos</button><button aria-pressed="false">Videojuegos</button><button aria-pressed="false">Realidad aumentada</button></div></div>
-<div class="grid"><a href="sinful-souls.html" class="card" data-type="1" id="card-sinful-souls"><div class="art"><img src="sinful-souls-3.jpg" alt="" loading="lazy"></div>
+<div class="row"><h2>Proyectos</h2><div class="filters" role="group" aria-label="Filtrar proyectos" hidden><button type="button" aria-controls="catalogo" data-filter="todos" aria-pressed="true">Todos<span aria-hidden="true">12</span></button><button type="button" aria-controls="catalogo" data-filter="finalizado" aria-pressed="false">Finalizado<span aria-hidden="true">6</span></button><button type="button" aria-controls="catalogo" data-filter="en-desarrollo" aria-pressed="false">En desarrollo<span aria-hidden="true">2</span></button><button type="button" aria-controls="catalogo" data-filter="colaboraciones" aria-pressed="false">Colaboraciones<span aria-hidden="true">4</span></button></div></div>
+<p class="sr" id="results" role="status"></p>
+<div class="grid" id="catalogo"><a href="sinful-souls.html" class="card" data-type="en-desarrollo" id="card-sinful-souls"><div class="art"><img src="sinful-souls-3.jpg" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Sinful Souls</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Diseño y programación · En desarrollo</div>
-<p>Un templario se adentra en las catacumbas en busca del Santo Grial. Allí le esperan los caballeros de su propia orden.</p></a><a href="ducktacle.html" class="card" data-type="1" id="card-ducktacle"><div class="art"><img src="ducktacle-1.jpg" alt="" loading="lazy"></div>
-<div class="cardline"><h3>Ducktacle</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Diseño de juego</div>
-<p>Protege a tus patitos y empuja a los depredadores al agua sin caer de la isla.</p></a><a href="la-paradoja-del-espejo.html" class="card" data-type="1" id="card-la-paradoja-del-espejo"><div class="art"><img src="la-paradoja-del-espejo-1.jpg" alt="" loading="lazy"></div>
-<div class="cardline"><h3>La Paradoja del Espejo</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Diseño de interfaz</div>
-<p>Dos jugadores, dos mitades de un mismo personaje. Si uno cae, los dos pierden.</p></a><a href="plague-of-the-inquisition.html" class="card" data-type="1" id="card-plague-of-the-inquisition"><div class="art"><img src="poti-emblema.png" alt="" loading="lazy"></div>
+<div class="role"><span>En desarrollo</span> · Diseño y programación</div>
+<p>Un templario se adentra en las catacumbas en busca del Santo Grial. Allí le esperan los caballeros de su propia orden.</p></a><a href="plague-of-the-inquisition.html" class="card" data-type="en-desarrollo" id="card-plague-of-the-inquisition"><div class="art"><img src="poti-emblema.png" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Plague of the Inquisition</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Narrativa y diseño del mundo · En desarrollo</div>
-<p>Las campanas doblan por los muertos. Esta noche, alguien cuenta los pasos de los vivos.</p></a><a href="future-quest.html" class="card" data-type="1" id="card-future-quest"><div class="art"><img src="future-quest-4.jpg" alt="" loading="lazy"></div>
+<div class="role"><span>En desarrollo</span> · Narrativa y diseño del mundo</div>
+<p>Las campanas doblan por los muertos. Esta noche, alguien cuenta los pasos de los vivos.</p></a><a href="future-quest.html" class="card" data-type="finalizado" id="card-future-quest"><div class="art"><img src="future-quest-4.jpg" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Future Quest</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Diseño de niveles</div>
-<p>Dos caminos llevan al castillo. En uno los saltos se complican y en el otro el suelo se derrumba a tus pies.</p></a><a href="survival-horror.html" class="card" data-type="1" id="card-survival-horror"><div class="art"><img src="survival-horror-1.jpg" alt="" loading="lazy"></div>
+<div class="role"><span>Finalizado</span> · Diseño de niveles</div>
+<p>Dos caminos llevan al castillo. En uno los saltos se complican y en el otro el suelo se derrumba a tus pies.</p></a><a href="survival-horror.html" class="card" data-type="finalizado" id="card-survival-horror"><div class="art"><img src="survival-horror-1.jpg" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Survival Horror</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Diseño de mecánicas</div>
-<p>Una linterna, pasillos estrechos y un armario desde el que decidir cuándo salir.</p></a><a href="inferno-feast.html" class="card" data-type="1" id="card-inferno-feast"><div class="art"><img src="inferno-feast-1.jpg" alt="" loading="lazy"></div>
-<div class="cardline"><h3>Inferno Feast</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Identidad visual e interfaz</div>
-<p>Cedrik llega al infierno dispuesto a luchar. Antes tendrá que saldar una deuda en la cocina.</p></a><a href="everything.html" class="card" data-type="1" id="card-everything"><div class="art"><img src="everything-ciudad.jpg" alt="" loading="lazy"></div>
-<div class="cardline"><h3>Everything: The King’s Burden</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Diseño de juego, guion e interfaz</div>
-<p>Una espada arrastra a un campesino hacia los aldeanos. Tu tarea es impedir que los hiera.</p></a><a href="cifras.html" class="card" data-type="1" id="card-cifras"><div class="art"><img src="cifras-1.jpg" alt="" loading="lazy"></div>
-<div class="cardline"><h3>Cifras</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Programación en C#</div>
-<p>Seis números, cuatro operaciones y una cifra objetivo. ¿Hasta dónde puedes acercarte?</p></a><a href="tower-defense-ar.html" class="card" data-type="2" id="card-tower-defense-ar"><div class="art"><img src="tower-defense-ar-1.jpg" alt="" loading="lazy"></div>
+<div class="role"><span>Finalizado</span> · Diseño de mecánicas</div>
+<p>Una linterna, pasillos estrechos y un armario desde el que decidir cuándo salir.</p></a><a href="tower-defense-ar.html" class="card" data-type="finalizado" id="card-tower-defense-ar"><div class="art"><img src="tower-defense-ar-1.jpg" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Tower Defense AR</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Programación de torres y oleadas</div>
-<p>Coloca arqueros y cañones sobre un tablero de realidad aumentada para frenar cada oleada.</p></a><a href="hierro-y-tormenta.html" class="card" data-type="2" id="card-hierro-y-tormenta"><div class="art"><img src="hierro-y-tormenta-1.jpg" alt="" loading="lazy"></div>
+<div class="role"><span>Finalizado</span> · Programación de torres y oleadas</div>
+<p>Coloca arqueros y cañones sobre un tablero de realidad aumentada para frenar cada oleada.</p></a><a href="hierro-y-tormenta.html" class="card" data-type="finalizado" id="card-hierro-y-tormenta"><div class="art"><img src="hierro-y-tormenta-1.jpg" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Hierro y Tormenta</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Programación de combate</div>
-<p>Enfoca dos cartas físicas con el móvil para que Bram y Lyra se enfrenten en un duelo por turnos.</p></a><a href="amueblar-ar.html" class="card" data-type="2" id="card-amueblar-ar"><div class="art"><img src="amueblar-ar-1.jpg" alt="" loading="lazy"></div>
+<div class="role"><span>Finalizado</span> · Programación de combate</div>
+<p>Enfoca dos cartas físicas con el móvil para que Bram y Lyra se enfrenten en un duelo por turnos.</p></a><a href="amueblar-ar.html" class="card" data-type="finalizado" id="card-amueblar-ar"><div class="art"><img src="amueblar-ar-1.jpg" alt="" loading="lazy"></div>
 <div class="cardline"><h3>Amueblar AR</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<div class="role">Programación de colisiones</div>
-<p>Prueba distintas distribuciones de muebles a escala real y calcula el presupuesto desde el móvil.</p></a></div>
+<div class="role"><span>Finalizado</span> · Programación de colisiones</div>
+<p>Prueba distintas distribuciones de muebles a escala real y calcula el presupuesto desde el móvil.</p></a><a href="cifras.html" class="card" data-type="finalizado" id="card-cifras"><div class="art"><img src="cifras-1.jpg" alt="" loading="lazy"></div>
+<div class="cardline"><h3>Cifras</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<div class="role"><span>Finalizado</span> · Programación en C#</div>
+<p>Seis números, cuatro operaciones y una cifra objetivo. ¿Hasta dónde puedes acercarte?</p></a><a href="everything.html" class="card" data-type="colaboraciones" id="card-everything"><div class="art"><img src="everything-ciudad.jpg" alt="" loading="lazy"></div>
+<div class="cardline"><h3>Everything: The King’s Burden</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<div class="role"><span>Colaboración</span> · Diseño de juego, guion e interfaz</div>
+<p>Una espada arrastra a un campesino hacia los aldeanos. Tu tarea es impedir que los hiera.</p></a><a href="ducktacle.html" class="card" data-type="colaboraciones" id="card-ducktacle"><div class="art"><img src="ducktacle-1.jpg" alt="" loading="lazy"></div>
+<div class="cardline"><h3>Ducktacle</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<div class="role"><span>Colaboración</span> · Diseño de juego</div>
+<p>Protege a tus patitos y empuja a los depredadores al agua sin caer de la isla.</p></a><a href="la-paradoja-del-espejo.html" class="card" data-type="colaboraciones" id="card-la-paradoja-del-espejo"><div class="art"><img src="la-paradoja-del-espejo-1.jpg" alt="" loading="lazy"></div>
+<div class="cardline"><h3>La Paradoja del Espejo</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<div class="role"><span>Colaboración</span> · Diseño de interfaz</div>
+<p>Dos jugadores, dos mitades de un mismo personaje. Si uno cae, los dos pierden.</p></a><a href="inferno-feast.html" class="card" data-type="colaboraciones" id="card-inferno-feast"><div class="art"><img src="inferno-feast-loyola.png" alt="" loading="lazy"></div>
+<div class="cardline"><h3>Inferno Feast</h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<div class="role"><span>Colaboración</span> · Identidad visual e interfaz</div>
+<p>Cedrik llega al infierno dispuesto a luchar. Antes tendrá que saldar una deuda en la cocina.</p></a></div>
 </section>
 <section id="sobre-mi"><div class="wrap bio"><div><h2>Sobre mí</h2><div class="location">Sevilla, España</div></div>
 <div><p>Soy Jose Ramón García Arqueros, técnico superior en Diseño y Gestión de la Producción Gráfica. Estudio Creación de Videojuegos y Animación Digital en la Universidad Loyola.</p>

@@ -177,3 +177,25 @@ dialog .pager span{font-size:14px;max-width:62vw}
  .shots-0 .shot{grid-column:span 2}
  .shots-0 .shot:nth-child(n+4){grid-column:span 3}
 }
+
+/* Categorías de proyectos */
+.filters button{display:inline-flex;align-items:center;gap:7px;min-height:44px;white-space:nowrap}
+.filters button span{font-size:.8em;color:#a6a6a6;font-variant-numeric:tabular-nums}
+.filters button[aria-pressed=true] span,.filters button:hover span{color:var(--accent)}
+.role span{color:#d8d8d8}
+#card-inferno-feast .art img{object-fit:contain;background:#151515}
+#card-inferno-feast:hover img{transform:none}
+.inferno .lead{grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr)}
+.inferno .player iframe{display:block}
+.inferno .sources{font-size:14px;gap:8px 24px}
+.inferno .actions{margin-top:0}
+@media(max-width:900px){
+ .inferno .lead{grid-template-columns:minmax(0,1fr)}
+ .filters{gap:16px;font-size:14px}
+}
+@media(max-width:550px){
+ .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;width:100%}
+ .filters button{justify-content:space-between;border-color:var(--line);font-size:clamp(12px,3.55vw,15px);gap:3px}
+ .filters button[aria-pressed=true],.filters button:hover{border-color:var(--accent)}
+ .filters button[aria-pressed=true]{color:var(--accent)}
+}
