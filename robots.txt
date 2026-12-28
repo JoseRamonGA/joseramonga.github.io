@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joseramonga.github.io/sitemap.xml
