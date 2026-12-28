@@ -39,7 +39,8 @@ if (viewer && viewer.showModal) {
     const picture = gallery[current].querySelector('img');
     one('#zoom').src = picture.src;
     one('#zoom').alt = picture.alt;
-    one('.pager span').textContent = (current + 1) + ' / ' + gallery.length;
+    one('#original').href = picture.src;
+    one('.pager span').textContent = (current + 1) + ' / ' + gallery.length + ' · ' + picture.alt;
   }
   all('.shot').forEach(item => item.onclick = event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey) return;
@@ -63,3 +64,19 @@ if (viewer && viewer.showModal) {
   };
   viewer.onclick = e => { if (e.target === viewer || e.target === one('#zoom')) viewer.close(); };
 }
+
+// El reproductor solo se carga cuando la persona decide ver el vídeo.
+all('a[data-youtube]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || location.protocol === 'file:') return;
+    event.preventDefault();
+    const frame = document.createElement('iframe');
+    frame.title = link.getAttribute('aria-label');
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.youtube + '?autoplay=1&rel=0';
+    link.replaceWith(frame);
+    frame.focus();
+  });
+});
