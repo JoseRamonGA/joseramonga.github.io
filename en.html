@@ -21,6 +21,39 @@
 <script defer src="inicio.js"></script>
 <link rel="stylesheet" href="secciones.css">
 <link rel="stylesheet" href="proyectos.css?v=70510196e">
+<style>
+.bar {gap:clamp(16px,2.4vw,36px)}
+.tools {gap:clamp(12px,1.5vw,24px)}
+.files {display:flex;align-items:center;gap:10px}
+.files .download {padding:9px 12px}
+.bio-files {display:flex;flex-wrap:wrap;column-gap:2em}
+@media(max-width:1100px){
+  .files .download {padding:8px 10px}
+  .files .download span {display:none}
+}
+@media(max-width:900px){.bar{gap:10px}}
+@media(max-width:650px){
+  .bar {gap:12px 0}
+  .files {position:absolute;right:5.5%;top:64px;gap:6px}
+  .files .download {position:static;padding:5px 8px}
+  .files .download svg {display:none}
+  nav {gap:3vw}
+  .bio-files {flex-direction:column;align-items:flex-start}
+  .bio-files a+a {margin-top:12px}
+}
+@media(max-width:390px){
+  nav {gap:10px;font-size:12px}
+  .files .download {padding:5px;font-size:12px}
+}
+@media(max-width:370px){.files{right:4%}}
+@media(max-width:345px){
+  .tools {display:contents}
+  .files {position:static;order:4;width:100%}
+  .files .download {flex:1;justify-content:center}
+  .files .download svg,.files .download span {display:inline}
+  nav {justify-content:space-between}
+}
+</style>
 </head>
 <body id="inicio">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,7 +61,7 @@
 <a class="brand" href="en.html"><span>Jose Ramón García Arqueros<small>Game design and programming</small></span></a>
 <nav><a href="#proyectos">Projects</a><a href="#sobre-mi">About me</a><a href="#contacto">Contact</a></nav>
 <div class="tools"><div class="langs"><a lang="es" href="index.html" >ES</a> / <a lang="en" href="en.html" aria-current="page">EN</a></div>
-<a class="download" href="Portfolio-Jose-Ramon-Garcia-Arqueros.pdf?v=84f080849" download aria-label="Download portfolio in Spanish"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Portfolio </span>PDF (ES)</a></div>
+<div class="files"><a class="download" href="Jose_Ramon_Garcia_Arqueros_CV.pdf" download aria-label="Download CV in Spanish (PDF)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>CV<span style="margin:0;white-space:pre"> PDF (ES)</span></a><a class="download" href="Portfolio-Jose-Ramon-Garcia-Arqueros.pdf?v=84f080849" download aria-label="Download portfolio in Spanish"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Portfolio<span style="margin:0;white-space:pre"> PDF (ES)</span></a></div></div>
 </div></header>
 <main id="main">
 <h1 class="sr">Jose Ramón García Arqueros · Game design and programming</h1>
@@ -122,7 +155,8 @@
 <section id="sobre-mi"><div class="wrap bio"><div><h2>About me</h2><div class="location">Seville, Spain</div></div>
 <div><p>I’m Jose Ramón García Arqueros. I have a higher vocational qualification in graphic design and print production, and I study Game Development and Digital Animation at Universidad Loyola.</p>
 <p>I design levels and interfaces and program gameplay mechanics. I’ve used Blueprints in Unreal Engine to build combat systems and enemy AI. In Unity, I use C# to develop augmented reality experiences. I also edit videos to show how my projects evolve.</p>
-<a href="Portfolio-Jose-Ramon-Garcia-Arqueros.pdf?v=84f080849" download>Download portfolio in Spanish (PDF) <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div></div></section>
+<div class="bio-files"><a href="Jose_Ramon_Garcia_Arqueros_CV.pdf" download>Download CV in Spanish (PDF) <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a href="Portfolio-Jose-Ramon-Garcia-Arqueros.pdf?v=84f080849" download>Download portfolio in Spanish (PDF) <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div></div></div></section>
 </main>
 <footer id="contacto"><div class="wrap"><h2>Contact</h2>
 <div class="contact"><a class="mail" href="mailto:jramongarciadesign@gmail.com">jramongarciadesign@gmail.com <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
