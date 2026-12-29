@@ -1,0 +1,36 @@
+/* Logotipos de las fichas y la selección de proyectos */
+.art.mirror, #card-la-paradoja-del-espejo .art {background:#08090a}
+.art.mirror img, #card-la-paradoja-del-espejo .art img {object-fit:contain; padding:4%}
+.slide.s2 img {object-fit:contain; width:52%;height:76%;top:12%;right:3%;filter:none}
+.slide.s2:after {display:none}
+@media(min-width:651px) {
+  .slide.s2 h2 {max-width:min(48%,7em);text-wrap:balance}
+  .slide.s2 img {width:min(47%,860px);height:68%;top:13%;right:max(1%,calc(50% - 755px))}
+}
+@media(min-width:651px) and (max-width:900px) {
+  .slide.s2 h2 {font-size:clamp(39px,6vw,52px)}
+}
+@media (max-width:650px) {
+  .slide.s2 img {width:100%;height:178px;top:17px;right:0}
+}
+.dread-cover {position:relative; isolation:isolate}
+.dread-cover img:first-child {filter:brightness(.64)}
+.dread-cover img.wordmark {position:absolute;inset:0;mix-blend-mode:screen}
+.bosses {padding-block:34px 42px;border-top:1px solid var(--line)}
+.bosses ol {list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%}
+.bosses h3 {font-size:23px;margin:6px 0 8px;line-height:1.28;letter-spacing:-.03em}
+.bosses p {text-wrap:pretty;line-height:1.6}
+.gallery.duck-play:has(:nth-child(3):last-child){max-width:800px;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1vw,18px)}
+.duck-play .shot{aspect-ratio:1280/2844}
+@media(max-width:700px) {
+  .bosses ol {grid-template-columns:1fr;gap:24px}
+  .bosses h3 {font-size:21px}
+}
+@media(min-width:901px){
+  .gallery.five:has(:nth-child(5)){grid-template-columns:repeat(6,minmax(0,1fr))}
+  .five .shot{grid-column:span 2}
+  .five .shot:nth-child(n+4){grid-column:span 3}
+}
+@media(max-width:650px) {
+  .gallery:not(.duck-play) .shot:nth-child(odd):last-child:not(:only-child){grid-column:1/-1}
+}
